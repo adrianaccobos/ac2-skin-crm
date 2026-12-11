@@ -4,14 +4,24 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import styles from "./crm.module.css";
 
+const links = [
+  { href: "/crm", label: "Contacts" },
+  { href: "/crm/segments", label: "Segments" },
+  { href: "/crm/quality", label: "Data quality" },
+  { href: "/catalogue", label: "Product catalogue" },
+];
+
 export function CrmNavigation() {
   const path = usePathname();
-  const segments = path.startsWith("/crm/segments");
+  const active = path.startsWith("/crm/contacts/") ? "/crm" : path;
   return (
     <nav className={styles.navigation} aria-label="CRM navigation">
-      <Link href="/crm" className={!segments ? styles.activeNav : undefined} aria-current={!segments ? "page" : undefined}>Contacts</Link>
-      <Link href="/crm/segments" className={segments ? styles.activeNav : undefined} aria-current={segments ? "page" : undefined}>Segments</Link>
-      <Link href="/catalogue">Product catalogue</Link>
+      {links.map(({ href, label }) => (
+        <Link key={href} href={href} className={href === active ? styles.activeNav : undefined}
+          aria-current={href === active ? "page" : undefined}>
+          {label}
+        </Link>
+      ))}
     </nav>
   );
 }
