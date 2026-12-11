@@ -1,0 +1,131 @@
+.page {
+  min-height: 100vh;
+  background: #faf7f4;
+  color: #392b29;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.content {
+  width: min(1200px, calc(100% - 48px));
+  margin: 0 auto;
+  padding-bottom: 48px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 78px;
+  color: #62473f;
+  font-size: .84rem;
+  letter-spacing: .04em;
+}
+
+.wordmark {
+  color: #392b29;
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: -.08em;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  overflow: hidden;
+  background: #ebcdd1;
+  border-radius: 22px;
+}
+
+.intro {
+  align-self: center;
+  padding: clamp(24px, 5vw, 64px);
+}
+
+.intro p {
+  margin: 0 0 16px;
+  color: #62473f;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.intro h1 {
+  margin: 0 0 18px;
+  font: normal clamp(2.6rem, 5.4vw, 5rem) / .99 Georgia, "Times New Roman", serif;
+  letter-spacing: -.055em;
+}
+
+.intro span {
+  color: #62473f;
+  font-size: 1rem;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 100%;
+  object-fit: cover;
+}
+
+.count, .notice {
+  margin: 28px 0 14px;
+  color: #62473f;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 14px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px;
+  background: #fffdfa;
+  border: 1px solid #e4d2c5;
+  border-radius: 14px;
+}
+
+.category {
+  margin: 0;
+  color: #62473f;
+  font-size: .82rem;
+}
+
+.card h2 {
+  margin: 8px 0 18px;
+  font: normal 1.4rem / 1.22 Georgia, "Times New Roman", serif;
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #e4d2c5;
+  font-size: .85rem;
+}
+
+.cardFooter span {
+  color: #62473f;
+  font-size: .75rem;
+  letter-spacing: .05em;
+}
+
+@media (max-width: 720px) {
+  .content {
+    width: calc(100% - 32px);
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+}
