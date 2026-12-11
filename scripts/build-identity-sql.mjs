@@ -1,46 +1,10 @@
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 import { parseCsv } from "./read-source-csv.mjs";
-import { readSourceRows, sourceDefinitions } from "./source-rows.mjs";
+import { readSourceRows } from "./source-rows.mjs";
+import { sourceSnapshotSql, stage } from "./source-snapshot-sql.mjs";
 import { resolveIdentities } from "../lib/identity-resolution.mjs";
 
-const sqlValue = value => {
-  if (value === null) return "null";
-  if (typeof value === "number") return String(value);
-  return "'" + value.replaceAll("'", "''") + "'";
-};
-
-function values(rows) {
-  return rows.map(row => "  (" + row.map(sqlValue).join(", ") + ")").join(",\n");
-}
-
-function stage(name, columns, rows) {
-  const declaration = `create temporary table ${name} (\n  ${columns.join(",\n  ")}\n) on commit drop;`;
-  if (!rows.length) return declaration;
-  return declaration + `\ninsert into ${name} values\n${values(rows)};`;
-}
-
-function verificationSql(definition) {
-  const { source, fields } = definition;
-  const fingerprint = fields
-    .map(field => `coalesce(octet_length(${field})::text || ':' || ${field}, '-1:')`)
-    .join(" ||\n               ");
-  return `  if exists (
-    select 1
-    from (select raw_id, content_hash from ac2_expected_sources where source = '${source}') e
-    full join (
-      select raw_id, md5(${fingerprint}) as content_hash
-      from public.source_${source}
-    ) actual using (raw_id)
-    where e.content_hash is distinct from actual.content_hash
-  ) then
-    raise exception 'Source ${source} differs from the CSV used for this identity run';
-  end if;`;
-}
-
 function buildSql(input, result) {
-  const expected = stage("ac2_expected_sources", [
-    "source text", "raw_id text", "content_hash text", "primary key (source, raw_id)",
-  ], input.map(row => [row.source, row.raw.raw_id, row.contentHash]));
   const contacts = stage("ac2_contact_plan", [
     "anchor text primary key", "full_name text", "name_norm text", "city text",
     "city_norm text", "email_norm text", "phone_norm text",
@@ -63,13 +27,7 @@ set local standard_conforming_strings = on;
 select pg_advisory_xact_lock(60465291);
 lock table public.source_online, public.source_store, public.source_events in share mode;
 
-${expected}
-
-do $verify$
-begin
-${sourceDefinitions.map(verificationSql).join("\n")}
-end
-$verify$;
+${sourceSnapshotSql(input)}
 
 ${contacts}
 
