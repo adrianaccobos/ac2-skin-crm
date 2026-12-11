@@ -93,6 +93,16 @@ async function QualityMetrics() {
         })}
       </div>
       <p className={quality.note}>Email is the only campaign channel configured in this demo.</p>
+      <details className={quality.rules}>
+        <summary>How customer records are matched</summary>
+        <ol>
+          <li>Link records with the same normalised email when the evidence identifies one person.</li>
+          <li>When a usable email is missing, link by exact phone if it identifies one contact.</li>
+          <li>When emails differ, link only if the exact phone and consistent name support the match. Flag it for review.</li>
+          <li>Hold weak or conflicting matches for manual review. A shared email, a shared phone or name and city alone can be ambiguous.</li>
+          <li>Give each remaining contact a new permanent CRM ID.</li>
+        </ol>
+      </details>
     </>
   );
 }

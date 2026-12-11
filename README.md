@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AC² Skin CRM
 
-## Getting Started
+**Adriana Casillas Cobos · Data Driven Marketing · Individual project**
 
-First, run the development server:
+[Open the live CRM](https://ac2-skin-crm.vercel.app/crm) · [Three-channel example](https://ac2-skin-crm.vercel.app/crm/contacts/51) · [Segments](https://ac2-skin-crm.vercel.app/crm/segments) · [Data quality](https://ac2-skin-crm.vercel.app/crm/quality) · [Product catalogue](https://ac2-skin-crm.vercel.app/catalogue)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+AC² Skin is a fictional Madrid skincare brand that sells online and in a boutique and hands out samples at pop-up events. Its teams see different parts of the same customer journey. The CRM links those records so marketing can see whether a person bought the product they tried, recognise repeat buyers and build follow-up audiences with effective email consent.
+
+```mermaid
+flowchart LR
+  S["Online orders · store tickets · event registrations"] --> L["Source links"]
+  L --> C["Contact · permanent CRM ID"]
+  C --> H["Purchases, visits and samples"]
+  C --> E["Email consent history"]
+  H --> A["Saved segment rules"]
+  E --> A
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## How records match
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **251 rows** matched on an exact, unambiguous normalised email.
+2. **116 rows** with no usable email matched one contact by exact phone.
+3. **12 rows** with different emails matched by exact phone and consistent name, then were flagged for review.
+4. **32 rows** with weak or conflicting evidence went to manual review.
+5. **259 records** started new contacts with permanent CRM IDs.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Data quality at 11 December 2026
 
-## Learn More
+| Measure | Count | Share |
+| --- | ---: | ---: |
+| Contacts with a usable email | 209 / 259 | 80.7% |
+| Contacts with effective email consent | 131 / 259 | 50.6% |
+| Duplicate source rows found and merged in the history | 15 / 670 | 2.2% |
+| Unresolved source rows | 32 / 670 | 4.8% |
+| Contacts with no activity in 24 months | 21 / 259 | 8.1% |
+| Contacts unreachable through the configured campaign channel | 128 / 259 | 49.4% |
 
-To learn more about Next.js, take a look at the following resources:
+## Activation and next step
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The CRM builds two email audiences, first purchase after a sample and Skin Prep Veil replenishment. Rules are recalculated when opened. The CSV contains only the eligible email addresses. Next, I would review the 32 unresolved rows and run a controlled test of the sample follow-up with a larger cohort.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+[Identity rules](data/IDENTITY-RESOLUTION.md) · [Audience and experiment rules](data/SEGMENTS.md) · [Quality definitions](data/DATA-QUALITY.md)
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+All contact and transaction data are fictional. The CRM uses Next.js, Supabase PostgreSQL and Vercel. I used ChatGPT to help design, implement and test the project, then validated the results in Supabase and on the deployed site.
