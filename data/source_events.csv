@@ -1,0 +1,121 @@
+raw_id,registration_id,full_name,city,email,phone,event_name,attended_at,sample_sku,skin_quiz,email_opt_in
+EV-ROW-0009,EV-0009,Elena Ríos Belda,Madrid,ac2.demo.009@example.invalid,+447700900009,Skin First Masterclass,16/10/2026,AC006,,yes
+EV-ROW-0047,EV-0047,Cristina Pérez Moya,Pozuelo de Alarcón,ac2.demo.077@example.invalid,+447700900077,The Glow Lab,23/11/2026,AC002,Oily,no
+EV-ROW-0061,EV-0061,Nerea Díaz León,Pozuelo de Alarcón, AC2.DEMO.221@EXAMPLE.INVALID  ,+447700900221,The Skin Prep Studio,2026-10-15T18:00:00Z,AC002,Combination,yes
+EV-ROW-0102,EV-0102,  ANGELA RIOS BELDA ,alcala de henares ,ac2.demo.003.alt@example.invalid,+447700900003,The Skin Prep Studio,19/10/2026,AC008,Sensitive,no
+EV-ROW-0100,EV-0100,Eva Gil Aranda,Getafe,,,The Skin Prep Studio,2024-10-12T18:00:00Z,AC001,Dry,yes
+EV-ROW-0059,EV-0059,Nuria Sanz Roig,Pozuelo de Alarcón, AC2.DEMO.189@EXAMPLE.INVALID  ,+447700900189,The Glow Lab,2026-10-13T18:00:00Z,AC002,,no
+EV-ROW-0081,EV-0081,Nuria Gil Aranda,Madrid,ac2.demo.241@example.invalid,07700-900241,Skin First Masterclass,2026-11-04T18:00:00Z,AC006,Combination,no
+EV-ROW-0104,EV-0104,Carmen Ríos Belda,Pozuelo de Alarcón,ac2.demo.005@example.invalid,+447700900005,Skin First Masterclass,2026-10-21T18:00:00Z,AC002,Dry,no
+EV-ROW-0062,EV-0062,  AITANA DIAZ LEON ,las rozas ,ac2.demo.222@example.invalid,+447700900222,The Glow Lab,16/10/2026,AC003,Oily,yes
+EV-ROW-0085,EV-0085,Marta Gil Aranda,Pozuelo de Alarcón,ac2.demo.245@example.invalid,+447700900245,The Skin Prep Studio,2026-11-08T18:00:00Z,AC002,Dry,no
+EV-ROW-0028,EV-0028,  MARIA LOPEZ SORIA ,getafe ,ac2.demo.028.alt@example.invalid,+447700900028,The Skin Prep Studio,04/11/2026,AC001,Sensitive,no
+EV-ROW-0031,EV-0031,Elena Pérez Moya,Pozuelo de Alarcón,ac2.demo.061@example.invalid,+447700900061,The Skin Prep Studio,2026-11-07T18:00:00Z,AC002,Combination,yes
+EV-ROW-0082,EV-0082,Rocío Gil Aranda,Madrid,ac2.demo.242@example.invalid,0044 7700 900242,The Skin Prep Studio,2026-11-05T18:00:00Z,AC007,Oily,yes
+EV-ROW-0048,EV-0048,  EVA PEREZ MOYA ,las rozas ,ac2.demo.078@example.invalid,0044 7700 900078,Skin First Masterclass,2026-11-24T18:00:00Z,AC003,Sensitive,yes
+EV-ROW-0032,EV-0032,Claudia Pérez Moya,Las Rozas,ac2.demo.062@example.invalid,unknown,The Glow Lab,2026-11-08T18:00:00Z,AC003,Oily,yes
+EV-ROW-0019,EV-0019,Irene Ríos Belda,Alcalá de Henares, AC2.DEMO.019.ALT@EXAMPLE.INVALID  ,+447700900019,The Skin Prep Studio,2026-10-26T18:00:00Z,AC008,,
+EV-ROW-0105,EV-0105,Inés Ríos Belda,Las Rozas,ac2.demo.006@example.invalid,+447700900006,The Skin Prep Studio,22/10/2026,AC003,Combination,yes
+EV-ROW-0077,EV-0077,Ángela Gil Aranda,Pozuelo de Alarcón, AC2.DEMO.237@EXAMPLE.INVALID  ,07700-900237,The Glow Lab,31/10/2026,AC002,Oily,yes
+EV-ROW-0008,EV-0008,Rocío Ríos Belda,Madrid,ac2.demo.008@example.invalid,+447700900008,The Glow Lab,2026-10-15,AC005,Sensitive,yes
+EV-ROW-0111,EV-0111,Paula Ríos Belda,Getafe, AC2.DEMO.012.ALT@EXAMPLE.INVALID  ,+447700900012,The Skin Prep Studio,2026-10-28T18:00:00Z,AC001,Oily,yes
+EV-ROW-0112,EV-0112,Nerea Ríos Belda,Pozuelo de Alarcón, AC2.DEMO.013@EXAMPLE.INVALID  ,+447700900013,The Glow Lab,2026-10-29T18:00:00Z,AC002,Sensitive,yes
+EV-ROW-0011,EV-0011,  MARTA RIOS BELDA ,alcala de henares ,ac2.demo.011@example.invalid,+447700900011,The Glow Lab,2026-10-18T18:00:00Z,AC008,Combination,yes
+EV-ROW-0017,EV-0017,Celia Ríos Belda,Madrid,,,The Glow Lab,24/10/2026,AC006,Oily,no
+EV-ROW-0052,EV-0052,Eva García Soler,Las Rozas,ac2.demo.182@example.invalid,+447700900182,The Skin Prep Studio,2026-11-28T18:00:00Z,AC003,Oily,no
+EV-ROW-0087,EV-0087,  NEREA GIL ARANDA ,leganes ,ac2.demo.247@example.invalid,07700-900247,Skin First Masterclass,2026-11-10T18:00:00Z,AC004,Oily,yes
+EV-ROW-0073,EV-0073,Cristina Díaz León,Madrid,ac2.demo.233@example.invalid,07700-900233,The Skin Prep Studio,2026-10-27T18:00:00Z,AC006,Sensitive,yes
+EV-ROW-0044,EV-0044,Sara Pérez Moya,Madrid,ac2.demo.074@example.invalid,+447700900074,The Glow Lab,20/11/2026,AC007,,yes
+EV-ROW-0067,EV-0067,+447700900227,Alcalá de Henares,ac2.demo.227@example.invalid,,The Skin Prep Studio,2026-10-21T18:00:00Z,AC008,Oily,no
+EV-ROW-0016,EV-0016,Vera Ríos Belda,Madrid, AC2.DEMO.016.ALT@EXAMPLE.INVALID  ,+447700900016,The Skin Prep Studio,2026-10-23T18:00:00Z,AC005,Combination,yes
+EV-ROW-0038,EV-0038,  VERA PEREZ MOYA ,getafe ,ac2.demo.068@example.invalid,0044 7700 900068,The Glow Lab,2026-11-14T18:00:00Z,AC001,Sensitive,yes
+EV-ROW-0006,EV-0006,  INES RIOS BELDA ,las rozas ,ac2.demo.006@example.invalid,+447700900006,Skin First Masterclass,2026-10-13T18:00:00Z,AC003,Combination,yes
+EV-ROW-0001,EV-0001,  LUCIA RIOS BELDA ,madrid , AC2.DEMO.001@EXAMPLE.INVALID  ,+447700900001,The Skin Prep Studio,2026-10-08T18:00:00Z,AC006,Combination,yes
+EV-ROW-0098,EV-0098,Laia Gil Aranda,Madrid,,,The Glow Lab,2026-11-21T18:00:00Z,AC007,Sensitive,yes
+EV-ROW-0115,EV-0115,Vera Ríos Belda,Madrid,ac2.demo.016.alt@example.invalid,+447700900016,The Glow Lab,2026-11-01T18:00:00Z,AC005,Combination,yes
+EV-ROW-0036,EV-0036,Aitana Pérez Moya,Madrid,ac2.demo.shared@example.invalid,+447700900066,Skin First Masterclass,12/11/2026,AC007,Combination,no
+EV-ROW-0034,EV-0034,  PAULA PEREZ MOYA ,madrid ,ac2.demo.064.alt@example.invalid,+447700900064,The Skin Prep Studio,2026-11-10T18:00:00Z,AC005,,yes
+EV-ROW-0071,EV-0071,Valeria Díaz León,Leganés,ac2.demo.231@example.invalid,07700-900231,The Glow Lab,2026-10-25T18:00:00Z,AC004,Combination,no
+EV-ROW-0066,EV-0066,Alba Díaz León,Madrid,ac2.demo.226@example.invalid,+447700900226,Skin First Masterclass,2026-10-20T18:00:00Z,AC007,Combination,yes
+EV-ROW-0069,EV-0069,Jimena Díaz León,Pozuelo de Alarcón,ac2.demo.229@example.invalid,+447700900229,Skin First Masterclass,2026-10-23T18:00:00Z,AC002,,yes
+EV-ROW-0010,EV-0010,Claudia Ríos Belda,Madrid,ac2.demo.010@example.invalid,+447700900010,The Skin Prep Studio,2026-10-17T18:00:00Z,AC007,Dry,no
+EV-ROW-0074,EV-0074,Eva Díaz León,Madrid,ac2.demo.234@example.invalid,07700-900234,The Glow Lab,28/10/2026,AC007,,no
+EV-ROW-0070,EV-0070,Sara Díaz León,Las Rozas,ac2.demo.230@example.invalid,07700-900230,The Skin Prep Studio,2026-10-24T18:00:00Z,AC003,Dry,yes
+EV-ROW-0002,EV-0002,  MARIA RIOS BELDA ,madrid , AC2.DEMO.002.ALT@EXAMPLE.INVALID  ,+447700900002,The Glow Lab,2026-10-09,AC007,Oily,yes
+EV-ROW-0013,EV-0013,Nerea Ríos Belda,Pozuelo de Alarcón,ac2.demo.013@example.invalid,+447700900013,The Skin Prep Studio,20/10/2026,AC002,Sensitive,yes
+EV-ROW-0005,EV-0005,Carmen Ríos Belda,Pozuelo de Alarcón,ac2.demo.005@example.invalid,+447700900005,The Glow Lab,12/10/2026,AC002,Dry,yes
+EV-ROW-0058,EV-0058,Inés Sanz Roig,Getafe,,07700-900188,The Skin Prep Studio,2026-10-12T18:00:00Z,AC001,Sensitive,yes
+EV-ROW-0072,EV-0072,  LAIA DIAZ LEON ,madrid ,ac2.demo.232@example.invalid,0044 7700 900232,Skin First Masterclass,2026-10-26T18:00:00Z,AC005,Oily,
+EV-ROW-0076,EV-0076,María Gil Aranda,Getafe, AC2.DEMO.236@EXAMPLE.INVALID  ,+447700900236,The Skin Prep Studio,30/10/2026,AC001,Combination,yes
+EV-ROW-0043,EV-0043,Jimena Pérez Moya,Madrid,ac2.demo.073.example.invalid,0044 7700 900073,The Skin Prep Studio,19/11/2026,AC006,Sensitive,no
+EV-ROW-0053,EV-0053,Lucía Sanz Roig,Leganés, AC2.DEMO.183@EXAMPLE.INVALID  ,+447700900183,The Glow Lab,2026-11-29T18:00:00Z,AC004,Sensitive,yes
+EV-ROW-0110,EV-0110,Marta Ríos Belda,Alcalá de Henares,ac2.demo.011@example.invalid,+447700900011,Skin First Masterclass,2026-10-27T18:00:00Z,AC008,Combination,yes
+EV-ROW-0065,EV-0065,Celia Díaz León,Madrid,ac2.demo.225@example.invalid,+447700900225,The Glow Lab,2026-10-19T18:00:00Z,AC006,Dry,yes
+EV-ROW-0033,EV-0033,Marta Pérez Moya,Leganés, AC2.DEMO.063@EXAMPLE.INVALID  ,unknown,Skin First Masterclass,2026-11-09T18:00:00Z,AC004,Sensitive,no
+EV-ROW-0118,EV-0086,Paula Gil Aranda,Las Rozas,ac2.demo.246@example.invalid,+447700900246,The Glow Lab,2026-11-09T18:00:00Z,AC003,Combination,yes
+EV-ROW-0109,EV-0109,Claudia Ríos Belda,Madrid,ac2.demo.010@example.invalid,+447700900010,The Glow Lab,2026-10-26T18:00:00Z,AC007,Dry,no
+EV-ROW-0068,EV-0068,Noelia Díaz León,Getafe,ac2.demo.228@example.invalid,07700-900228,The Glow Lab,2026-10-22T18:00:00Z,AC001,Sensitive,yes
+EV-ROW-0064,EV-0064,Vera Díaz León,Madrid, AC2.DEMO.224@EXAMPLE.INVALID  ,07700-900224,The Skin Prep Studio,2026-10-18T18:00:00Z,AC005,,no
+EV-ROW-0035,EV-0035,  NEREA PEREZ MOYA ,madrid ,ac2.demo.shared@example.invalid,+447700900065,The Glow Lab,2026-11-11T18:00:00Z,AC006,Dry,yes
+EV-ROW-0057,EV-0057,Carmen Sanz Roig,Alcalá de Henares,ac2.demo.187@example.invalid,+447700900187,Skin First Masterclass,2026-10-11T18:00:00Z,AC008,Oily,yes
+EV-ROW-0056,EV-0056,  SOFIA SANZ ROIG ,madrid ,,0044 7700 900186,The Glow Lab,10/10/2026,AC007,Combination,yes
+EV-ROW-0012,EV-0012,Paula Ríos Belda,Getafe,ac2.demo.012.alt@example.invalid,+447700900012,Skin First Masterclass,2026-10-19T18:00:00Z,AC001,Oily,yes
+EV-ROW-0113,EV-0113,Aitana Ríos Belda,Las Rozas,ac2.demo.014@example.invalid,+447700900014,Skin First Masterclass,2026-10-30T18:00:00Z,AC003,,no
+EV-ROW-0079,EV-0079,  CARMEN GIL ARANDA ,leganes , AC2.DEMO.239@EXAMPLE.INVALID  ,07700-900239,The Skin Prep Studio,02/11/2026,AC004,,yes
+EV-ROW-0007,EV-0007,  NURIA RIOS BELDA ,leganes ,ac2.demo.007@example.invalid,+447700900007,The Skin Prep Studio,2026-10-14T18:00:00Z,AC004,Oily,no
+EV-ROW-0083,EV-0083,Elena Gil Aranda,Alcalá de Henares, AC2.DEMO.243@EXAMPLE.INVALID  ,0044 7700 900243,The Glow Lab,06/11/2026,AC008,Sensitive,yes
+EV-ROW-0021,EV-0021,  JIMENA RIOS BELDA ,pozuelo de alarcon ,ac2.demo.021@example.invalid,+447700900021,Skin First Masterclass,2026-10-28T18:00:00Z,AC002,Combination,no
+EV-ROW-0117,EV-0117,  ALBA RIOS BELDA ,madrid ,,,The Skin Prep Studio,2026-11-03,AC007,Sensitive,yes
+EV-ROW-0037,EV-0037,Lola Pérez Moya,Alcalá de Henares, AC2.DEMO.067.ALT@EXAMPLE.INVALID  ,07700-900067,The Skin Prep Studio,13/11/2026,AC008,Oily,yes
+EV-ROW-0089,EV-0089,  LOLA GIL ARANDA ,madrid ,ac2.demo.249@example.invalid,07700-900249,The Glow Lab,2026-11-12T18:00:00Z,AC006,,yes
+EV-ROW-0014,EV-0014,  AITANA RIOS BELDA ,las rozas ,ac2.demo.014@example.invalid,+447700900014,The Glow Lab,2026-10-21T18:00:00Z,AC003,,no
+EV-ROW-0091,EV-0091,Celia Gil Aranda,Alcalá de Henares, AC2.DEMO.251@EXAMPLE.INVALID  ,+447700900251,The Skin Prep Studio,2026-11-14T18:00:00Z,AC008,Combination,
+EV-ROW-0004,EV-0004,  SOFIA RIOS BELDA ,getafe , AC2.DEMO.004.ALT@EXAMPLE.INVALID  ,+447700900004,The Skin Prep Studio,2026-10-11T18:00:00Z,AC001,,yes
+EV-ROW-0094,EV-0094,Noelia Gil Aranda,Las Rozas,,,The Skin Prep Studio,2026-11-17T18:00:00Z,AC003,,yes
+EV-ROW-0088,EV-0088,Aitana Gil Aranda,Madrid,ac2.demo.248@example.invalid,+447700900248,The Skin Prep Studio,2026-11-11T18:00:00Z,AC005,Sensitive,no
+EV-ROW-0107,EV-0107,Rocío Ríos Belda,Madrid,ac2.demo.008@example.invalid,+447700900008,Skin First Masterclass,2026-10-24T18:00:00Z,AC005,Sensitive,yes
+EV-ROW-0022,EV-0022,Sara Ríos Belda,Las Rozas,ac2.demo.022@example.invalid,+447700900022,The Skin Prep Studio,2026-10-29T18:00:00Z,AC003,Oily,yes
+EV-ROW-0055,EV-0055,  ANGELA SANZ ROIG ,madrid ,ac2.demo.185@example.invalid,+447700900185,The Skin Prep Studio,2026-10-09T18:00:00Z,AC006,Dry,no
+EV-ROW-0040,EV-0040,Alba Pérez Moya,Las Rozas,ac2.demo.070@example.invalid,+447700900070,The Skin Prep Studio,2026-11-16T18:00:00Z,AC003,Dry,no
+EV-ROW-0090,EV-0090,Vera Gil Aranda,Madrid,ac2.demo.250.example.invalid,0044 7700 900250,Skin First Masterclass,2026-11-13,AC007,Dry,yes
+EV-ROW-0049,EV-0049,  LUCIA SAEZ VIDAL ,leganes , AC2.DEMO.079@EXAMPLE.INVALID  ,0044 7700 900079,The Skin Prep Studio,2026-11-25T18:00:00Z,AC004,,yes
+EV-ROW-0020,EV-0020,Noelia Ríos Belda,Getafe,ac2.demo.020@example.invalid,+447700900020,The Glow Lab,2026-10-27T18:00:00Z,AC001,Dry,yes
+EV-ROW-0108,EV-0108,Elena Ríos Belda,Madrid,ac2.demo.009@example.invalid,+447700900009,The Skin Prep Studio,2026-10-25T18:00:00Z,AC006,,no
+EV-ROW-0092,EV-0092,Alba Gil Aranda,Getafe,,,The Glow Lab,2026-11-15T18:00:00Z,AC001,Oily,no
+EV-ROW-0003,EV-0003,Ángela Ríos Belda,Alcalá de Henares, AC2.DEMO.003.ALT@EXAMPLE.INVALID  ,+447700900003,Skin First Masterclass,10/10/2026,AC008,Sensitive,no
+EV-ROW-0095,EV-0095,Jimena Gil Aranda,Leganés,,,The Glow Lab,2026-11-18T18:00:00Z,AC004,Dry,no
+EV-ROW-0119,EV-0040,Alba Pérez Moya,Las Rozas,ac2.demo.070@example.invalid,+447700900070,The Skin Prep Studio,2026-11-16T18:00:00Z,AC003,Dry,no
+EV-ROW-0050,EV-0050,María Sáez Vidal,Madrid,ac2.demo.080@example.invalid,0044 7700 900080,The Glow Lab,2026-11-26T18:00:00Z,AC005,Dry,no
+EV-ROW-0041,EV-0041,Irene Pérez Moya,Leganés,ac2.demo.071@example.invalid,unknown,The Glow Lab,2026-11-17T18:00:00Z,AC004,Combination,yes
+EV-ROW-0114,EV-0114,Lola Ríos Belda,Leganés, AC2.DEMO.015@EXAMPLE.INVALID  ,+447700900015,The Skin Prep Studio,2026-10-31T18:00:00Z,AC004,Dry,yes
+EV-ROW-0106,EV-0106,Nuria Ríos Belda,Leganés,ac2.demo.007@example.invalid,+447700900007,The Glow Lab,2026-10-23T18:00:00Z,AC004,Oily,no
+EV-ROW-0039,EV-0039,Celia Pérez Moya,Pozuelo de Alarcón,ac2.demo.069@example.invalid,0044 7700 900069,Skin First Masterclass,2026-11-15T18:00:00Z,AC002,,yes
+EV-ROW-0018,EV-0018,Alba Ríos Belda,Madrid,,,Skin First Masterclass,2026-10-25,AC007,Sensitive,yes
+EV-ROW-0045,EV-0045,Valeria Pérez Moya,Alcalá de Henares, AC2.DEMO.075@EXAMPLE.INVALID  ,07700-900075,Skin First Masterclass,2026-11-21T18:00:00Z,AC008,Dry,yes
+EV-ROW-0029,EV-0029,Ángela López Soria,Pozuelo de Alarcón, AC2.DEMO.029@EXAMPLE.INVALID  ,+447700900029,The Glow Lab,2026-11-05T18:00:00Z,AC002,,yes
+EV-ROW-0042,EV-0042,  NOELIA PEREZ MOYA ,madrid ,ac2.demo.072@example.invalid,0044 7700 900072,Skin First Masterclass,2026-11-18T18:00:00Z,AC005,Oily,
+EV-ROW-0026,EV-0026,Eva Ríos Belda,Madrid,ac2.demo.026.alt@example.invalid,+447700900026,The Glow Lab,02/11/2026,AC007,Combination,yes
+EV-ROW-0063,EV-0063,Lola Díaz León,Leganés,ac2.demo.223@example.invalid,+447700900223,Skin First Masterclass,2026-10-17,AC004,Sensitive,yes
+EV-ROW-0078,EV-0078,Sofía Gil Aranda,Las Rozas, AC2.DEMO.238@EXAMPLE.INVALID  ,+447700900238,Skin First Masterclass,2026-11-01T18:00:00Z,AC003,Sensitive,no
+EV-ROW-0093,EV-0093,  IRENE GIL ARANDA ,pozuelo de alarcon ,,,Skin First Masterclass,2026-11-16T18:00:00Z,AC002,Sensitive,yes
+EV-ROW-0080,EV-0080,Inés Gil Aranda,Madrid,ac2.demo.240@example.invalid,+447700900240,The Glow Lab,2026-11-03T18:00:00Z,AC005,Dry,yes
+EV-ROW-0075,EV-0075,Lucía Gil Aranda,Alcalá de Henares,ac2.demo.235@example.invalid,0044 7700 900235,Skin First Masterclass,2026-10-29T18:00:00Z,AC008,Dry,yes
+EV-ROW-0116,EV-0116,Celia Ríos Belda,Madrid,,,Skin First Masterclass,2026-11-02T18:00:00Z,AC006,Oily,
+EV-ROW-0099,EV-0099,Cristina Gil Aranda,Alcalá de Henares,,,Skin First Masterclass,2026-11-22T18:00:00Z,AC008,,no
+EV-ROW-0015,EV-0015,Lola Ríos Belda,Leganés,ac2.demo.015@example.invalid,+447700900015,Skin First Masterclass,2026-10-22T18:00:00Z,AC004,Dry,yes
+EV-ROW-0103,EV-0103,Sofía Ríos Belda,Getafe,ac2.demo.004.alt@example.invalid,+447700900004,The Glow Lab,2026-10-20,AC001,,yes
+EV-ROW-0097,EV-0097,Valeria Gil Aranda,Madrid,,,The Skin Prep Studio,2026-11-20T18:00:00Z,AC006,Oily,yes
+EV-ROW-0086,EV-0086,Paula Gil Aranda,Las Rozas,ac2.demo.246@example.invalid,+447700900246,The Glow Lab,2026-11-09T18:00:00Z,AC003,Combination,yes
+EV-ROW-0060,EV-0060,  ROCIO SANZ ROIG ,las rozas ,ac2.demo.190@example.invalid,07700-900190,Skin First Masterclass,2026-10-14T18:00:00Z,AC003,Dry,yes
+EV-ROW-0024,EV-0024,  MARINA CRUZ NAVAS ,madrid ,ac2.demo.024@example.invalid,+447700900024,Skin First Masterclass,2026-10-31T18:00:00Z,AC005,,no
+EV-ROW-0030,EV-0030,Sofía López Soria,Las Rozas,ac2.demo.030@example.invalid,+447700900030,Skin First Masterclass,06/11/2026,AC003,Dry,yes
+EV-ROW-0046,EV-0046,Laia Pérez Moya,Getafe,ac2.demo.076@example.invalid,0044 7700 900076,The Skin Prep Studio,2026-11-22T18:00:00Z,AC001,Combination,yes
+EV-ROW-0025,EV-0025,  MARINA CRUZ NAVAS ,madrid ,ac2.demo.025@example.invalid,+447700900025,The Skin Prep Studio,2026-11-01T18:00:00Z,AC006,Dry,yes
+EV-ROW-0054,EV-0054,María Sanz Roig,Madrid,ac2.demo.184@example.invalid,0044 7700 900184,Skin First Masterclass,2026-10-08T18:00:00Z,AC005,,yes
+EV-ROW-0051,EV-0051,Cristina García Soler,Pozuelo de Alarcón,ac2.demo.181.example.invalid,+447700900181,Skin First Masterclass,2026-11-27T18:00:00Z,AC002,Combination,yes
+EV-ROW-0084,EV-0084,Claudia Gil Aranda,Getafe,ac2.demo.244@example.invalid,+447700900244,Skin First Masterclass,2026-11-07T18:00:00Z,AC001,,yes
+EV-ROW-0101,EV-0101,María Ríos Belda,Madrid,ac2.demo.002.alt@example.invalid,+447700900002,Skin First Masterclass,2026-10-18T18:00:00Z,AC007,Oily,yes
+EV-ROW-0120,EV-0088,Aitana Gil Aranda,Madrid,ac2.demo.248@example.invalid,+447700900248,The Skin Prep Studio,2026-11-11T18:00:00Z,AC005,Sensitive,no
+EV-ROW-0027,EV-0027,Lucía López Soria,Alcalá de Henares,ac2.demo.027.alt@example.invalid,+447700900027,Skin First Masterclass,2026-11-03T18:00:00Z,AC008,Oily,yes
+EV-ROW-0096,EV-0096,Sara Gil Aranda,Madrid,,,Skin First Masterclass,2026-11-19,AC005,Combination,yes
+EV-ROW-0023,EV-0023,Valeria Ríos Belda,Leganés,ac2.demo.023.alt@example.invalid,+447700900023,The Glow Lab,2026-10-30T18:00:00Z,AC004,Sensitive,yes

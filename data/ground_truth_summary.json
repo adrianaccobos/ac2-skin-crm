@@ -1,0 +1,106 @@
+{
+  "seed": 20261211,
+  "analysis_date": "2026-12-11",
+  "rows_by_source": {
+    "online": 400,
+    "store": 150,
+    "events": 120
+  },
+  "distinct_transactions_by_source": {
+    "online": 393,
+    "store": 145,
+    "events": 117
+  },
+  "distinct_people": 260,
+  "people_in_multiple_sources": 90,
+  "people_in_all_three_sources": 30,
+  "people_with_second_event_email": 12,
+  "duplicated_rows_by_source": {
+    "online": 7,
+    "store": 5,
+    "events": 3
+  },
+  "defect_rows_by_source": {
+    "online": {
+      "amount_format_variant": 10,
+      "date_dd_mm_yyyy": 22,
+      "date_iso_without_time": 8,
+      "duplicate_transaction": 7,
+      "email_case_and_spaces": 32,
+      "email_invalid": 7,
+      "email_missing": 18,
+      "email_shared_by_distinct_people": 3,
+      "name_and_city_format_variant": 28,
+      "name_and_city_shared_by_distinct_people": 2,
+      "phone_format_variant": 30,
+      "phone_in_name_field": 3,
+      "phone_invalid": 3,
+      "phone_missing": 3,
+      "phone_shared_by_distinct_people": 5
+    },
+    "store": {
+      "amount_format_variant": 10,
+      "date_dd_mm_yyyy": 22,
+      "date_iso_without_time": 8,
+      "duplicate_transaction": 5,
+      "name_and_city_format_variant": 28,
+      "name_and_city_shared_by_distinct_people": 2,
+      "phone_format_variant": 30,
+      "phone_in_name_field": 4,
+      "phone_invalid": 3,
+      "phone_missing": 6,
+      "phone_shared_by_distinct_people": 2
+    },
+    "events": {
+      "date_dd_mm_yyyy": 22,
+      "date_iso_without_time": 8,
+      "duplicate_transaction": 3,
+      "email_case_and_spaces": 24,
+      "email_invalid": 3,
+      "email_missing": 15,
+      "email_shared_by_distinct_people": 2,
+      "later_explicit_opt_out": 3,
+      "name_and_city_format_variant": 28,
+      "name_and_city_shared_by_distinct_people": 2,
+      "phone_format_variant": 30,
+      "phone_in_name_field": 1,
+      "phone_invalid": 3,
+      "phone_missing": 14,
+      "second_email_same_person": 17
+    }
+  },
+  "of_eligible_first_sample_recipients": {
+    "recipients_with_30_days_followup": 71,
+    "converted_on_sampled_sku": 19,
+    "purchased_another_product_only": 5
+  },
+  "intentional_identity_cases": {
+    "shared_email_distinct_people": [
+      "P065",
+      "P066"
+    ],
+    "shared_phone_distinct_people": [
+      "P050",
+      "P051"
+    ],
+    "same_name_and_city_distinct_people": [
+      "P024",
+      "P025"
+    ],
+    "second_email_same_person": [
+      "P002",
+      "P003",
+      "P004",
+      "P012",
+      "P016",
+      "P019",
+      "P023",
+      "P026",
+      "P027",
+      "P028",
+      "P064",
+      "P067"
+    ],
+    "three_sources_conversion_example": "P001"
+  }
+}
