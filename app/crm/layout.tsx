@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
 import styles from "./crm.module.css";
+import { CrmNavigation } from "./navigation";
 
 export const metadata: Metadata = {
   title: { default: "Contacts | AC² Skin CRM", template: "%s | AC² Skin CRM" },
@@ -16,10 +17,9 @@ export default function CrmLayout({ children }: { children: ReactNode }) {
           <span className={styles.mark} aria-hidden="true">ac²</span>
           <span>AC² Skin CRM</span>
         </Link>
-        <nav className={styles.navigation} aria-label="CRM navigation">
-          <Link className={styles.activeNav} href="/crm">Contacts</Link>
-          <Link href="/catalogue">Product catalogue</Link>
-        </nav>
+        <Suspense>
+          <CrmNavigation />
+        </Suspense>
         <p className={styles.demoNote}>Fictional data · Academic demo</p>
       </aside>
       <main className={styles.main}>{children}</main>
