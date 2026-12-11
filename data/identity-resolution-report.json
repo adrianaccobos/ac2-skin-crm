@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "totalRows": 670,
+    "pass1Email": 251,
+    "pass2Phone": 116,
+    "pass3LinkedAndFlagged": 12,
+    "pass4RowsQueued": 32,
+    "pass5NewContacts": 259,
+    "linkedRows": 638,
+    "reviewCandidates": 49
+  },
+  "groundTruthComparison": {
+    "falseMergeContacts": 0,
+    "truthPeopleWithLinkedRows": 259,
+    "truthPeopleSplitAcrossContacts": 0,
+    "truthRowsWithoutLinks": 32
+  }
+}
