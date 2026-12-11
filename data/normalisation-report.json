@@ -1,0 +1,41 @@
+[
+  {
+    "source": "online",
+    "rows": 400,
+    "duplicateRows": 7,
+    "nullName": 3,
+    "nullCity": 0,
+    "nullEmail": 25,
+    "nullPhone": 3,
+    "nullDate": 0,
+    "nullAmount": 0,
+    "unknownEmailConsent": 20,
+    "phoneRecoveredFromName": 3
+  },
+  {
+    "source": "store",
+    "rows": 150,
+    "duplicateRows": 5,
+    "nullName": 4,
+    "nullCity": 0,
+    "nullEmail": null,
+    "nullPhone": 5,
+    "nullDate": 0,
+    "nullAmount": 0,
+    "unknownEmailConsent": null,
+    "phoneRecoveredFromName": 4
+  },
+  {
+    "source": "events",
+    "rows": 120,
+    "duplicateRows": 3,
+    "nullName": 1,
+    "nullCity": 0,
+    "nullEmail": 18,
+    "nullPhone": 16,
+    "nullDate": 0,
+    "nullAmount": null,
+    "unknownEmailConsent": 5,
+    "phoneRecoveredFromName": 1
+  }
+]
